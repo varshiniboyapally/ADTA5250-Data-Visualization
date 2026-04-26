@@ -1,0 +1,10 @@
+.DS_Store
+.ipynb_checkpoints/
+__pycache__/
+*.pptx
+*.mov
+*.mp4
+*.pkg
+*.zip
+# Exclude large screen recording
+Screen Recording*
